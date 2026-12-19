@@ -24,3 +24,5 @@ python3 -P -s main.py
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+Bounty page: https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db
